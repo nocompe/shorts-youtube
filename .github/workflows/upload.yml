@@ -45,7 +45,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add queue
+          [ -n "$(ls queue/*.json 2>/dev/null)" ] || exit 0
+          git add queue/*.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Subido a YouTube: $(git diff --cached --name-only | xargs -n1 basename | tr '\n' ' ')"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
