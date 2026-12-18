@@ -1,0 +1,26 @@
+{
+  "id": "0002-elefantes-puente",
+  "release_tag": "video-0002-elefantes-puente",
+  "asset": "0002-elefantes-puente.mp4",
+  "title": "21 elefantes cruzaron este puente para probar que no se caía #Shorts",
+  "description": "En 1884, el circo de P. T. Barnum hizo cruzar 21 elefantes por el puente de Brooklyn, con el gigantesco Jumbo a la cabeza. ¿El motivo? Un año antes, seis días después de la inauguración, alguien gritó que el puente se caía y se armó una estampida.\n\nEl puente ni se inmutó: John Roebling lo diseñó seis veces más fuerte de lo necesario. Incluso con el alambre defectuoso que vendió un proveedor tramposo, aguantaba cuatro veces más.\n\nY por Jumbo, hoy a todo lo enorme le decimos \"tamaño jumbo\".\n\nDatos: puente de Brooklyn, Nueva York. Inaugurado el 24 de mayo de 1883; estampida el 30 de mayo de 1883; desfile de elefantes el 17 de mayo de 1884.\nAnimación hecha con código basado en claude-animated-shorts (mromidev, licencia MIT). Narración con voz sintética.\n\n#Shorts #historia #curiosidades #ingeniería",
+  "tags": [
+    "historia",
+    "curiosidades",
+    "puente de Brooklyn",
+    "elefantes",
+    "Jumbo",
+    "Barnum",
+    "ingeniería",
+    "Nueva York",
+    "shorts",
+    "animación"
+  ],
+  "category_id": "27",
+  "language": "es",
+  "privacy": "public",
+  "made_for_kids": false,
+  "synthetic_media": true,
+  "publish_after": null,
+  "status": "pending"
+}
