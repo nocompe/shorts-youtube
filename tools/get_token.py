@@ -28,7 +28,7 @@ def main():
     from google_auth_oauthlib.flow import InstalledAppFlow
     flow = InstalledAppFlow.from_client_secrets_file(args.client_secret, SCOPES)
     creds = flow.run_local_server(port=0, access_type="offline", prompt="consent",
-                                  authorization_prompt_message="Abriendo el navegador para autorizar YouTube...",
+                                  authorization_prompt_message="Abriendo el navegador para autorizar YouTube. Si no se abre, entra a:\n{url}",
                                   success_message="Listo, ya puedes cerrar esta pestaña.")
     if not creds.refresh_token:
         sys.exit("Google no devolvió refresh token. Quita el acceso de la app en myaccount.google.com/permissions y repite.")
