@@ -1,0 +1,51 @@
+{
+  "palabra": "ROBO",
+  "frase": ["POR LO QUE LE HIZO", "ESTE MAPACHE A UNA NUTRIA", "MIENTRAS CENABA."],
+  "credito": "VIDEO REAL: KAREN MCDONALD / SMITHSONIAN (CC BY 3.0)",
+  "fuente": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Otter_vs._Raccoon_-short.webm",
+    "archivo": "clip.webm",
+    "sha256": "942912d94d30d49c453c2aa84269a8c87573d76e9e9015a22bc95c9494ce7664",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Otter_vs._Raccoon_-short.webm",
+    "original": "https://www.youtube.com/watch?v=rhhXgNMro3s",
+    "licencia": "CC BY 3.0",
+    "autor": "Smithsonian",
+    "comprobado": "2026-12-19: YouTube muestra 'Creative Commons Attribution license (reuse allowed)' en el canal verificado Smithsonian"
+  },
+  "eq": "gamma=1.12",
+  "seg": [
+    {"a": 1.7, "b": 9.0, "v": 1.0, "vol": 1.0, "cam": [[1.7, 540, 794, 1080], [2.4, 540, 794, 1080], [3.6, 400, 760, 800], [6.4, 400, 800, 780], [7.6, 430, 830, 800], [8.3, 500, 800, 1000], [8.7, 540, 800, 1080]]},
+    {"a": 6.25, "b": 8.85, "v": 0.42, "vol": 0.45, "tag": "REPETICIÓN", "cam": [[6.25, 400, 800, 620], [7.6, 430, 840, 600], [8.2, 480, 880, 660], [8.7, 450, 930, 860]]},
+    {"a": 8.95, "b": 12.4, "v": 1.0, "vol": 0.25, "cam": [[8.95, 470, 830, 800], [9.8, 450, 830, 600], [12.4, 450, 820, 440]]}
+  ],
+  "marcas": [{"seg": 0, "a": 2.5, "b": 4.5, "r": 46, "pos": [[2.5, 222, 612], [3.25, 248, 612], [4.0, 300, 625], [4.5, 345, 645]]}],
+  "subs": [
+    {"seg": 0, "a": 2.5, "b": 4.5, "c": "r", "t": ["OJO CON ESOS OJITOS..."]},
+    {"seg": 0, "a": 5.2, "b": 6.4, "c": "a", "t": ["MAPACHE: BUENAS NOCHES"]},
+    {"seg": 0, "a": 6.4, "b": 7.1, "c": "a", "t": ["¿TE VAS A COMER ESO?"]},
+    {"seg": 0, "a": 8.0, "b": 9.0, "c": "b", "t": ["NUTRIA: ¡OYE, MI CENA!"]},
+    {"seg": 1, "a": 6.3, "b": 7.0, "c": "a", "t": ["FASE 1: EL ABRAZO"]},
+    {"seg": 1, "a": 7.1, "b": 7.95, "c": "a", "t": ["FASE 2: EL FORCEJEO"]},
+    {"seg": 1, "a": 8.05, "b": 8.85, "c": "a", "t": ["FASE 3: LA HUIDA"]},
+    {"seg": 2, "a": 9.3, "b": 10.7, "c": "b", "t": ["NUTRIA: ..."]},
+    {"seg": 2, "a": 10.8, "b": 12.4, "c": "b", "t": ["NUTRIA: ¿ALGUIEN", "ANOTÓ LA PLACA?"]}
+  ],
+  "musica": [
+    {"tema": "rey", "seg": 0, "a": 1.7, "b": 6.95, "bpm": 138, "acelera": 1.7, "vol": 0.5},
+    {"tema": "quinta", "seg": 1, "a": 6.3, "b": 8.8, "bpm": 104, "vol": 0.34},
+    {"tema": "funebre", "seg": 2, "a": 9.2, "b": 12.4, "bpm": 84, "vol": 0.42}
+  ],
+  "golpes": [
+    {"tipo": "pop", "seg": 0, "t": 2.5, "vol": 0.5},
+    {"tipo": "boom", "seg": 0, "t": 6.95, "vol": 0.6},
+    {"tipo": "zas", "seg": 0, "t": 8.45, "vol": 0.5},
+    {"tipo": "rebobina", "seg": 1, "t": 6.25, "vol": 0.35},
+    {"tipo": "boom", "seg": 1, "t": 6.8, "vol": 0.5},
+    {"tipo": "boom", "seg": 1, "t": 7.5, "vol": 0.5},
+    {"tipo": "zas", "seg": 1, "t": 8.35, "vol": 0.6}
+  ],
+  "titulo": "Este mapache le robó la cena a una nutria en su cara 😂 #viral #animales #Shorts",
+  "descripcion": "Una nutria cenaba tranquila en un muelle... hasta que aparecieron dos ojitos en la oscuridad. El mapache la abrazó, le quitó la cena y salió corriendo 😂 (Los diálogos son broma, el robo es real.)\n\n¿De qué equipo eres: nutria 🦦 o mapache 🦝? 👇\n\nVideo original: \"Otter vs. Raccoon\", Karen McDonald / Smithsonian Environmental Research Center (Smithsonian), licencia Creative Commons Atribución 3.0: https://creativecommons.org/licenses/by/3.0/\nOriginal: https://www.youtube.com/watch?v=rhhXgNMro3s\nCambios: recorte, cámara lenta, textos, efectos y música propios. El Smithsonian no patrocina ni avala este video.\n\n#Shorts #animales #mapache #nutria #humor #viral #parati",
+  "tags": ["animales", "mapache", "nutria", "humor", "gracioso", "animales graciosos", "robo", "viral", "shorts", "parati"],
+  "categoria": 23
+}
